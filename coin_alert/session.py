@@ -21,7 +21,7 @@ from .config import Config, read_cookie_file
 logger = logging.getLogger(__name__)
 
 SERVLET_NAME = "WCCMainPlatV5"
-URL = f"https://jinianbi.ccb.com/tran/{SERVLET_NAME}"
+URL = f"https://jinianbi.ccb.cn/tran/{SERVLET_NAME}"
 TIMEOUT = (5, 15)   # (连接, 读取) 秒
 ROLLING_KEYS = ("tranCCBIBS1", "tranFAVOR")
 
@@ -30,7 +30,7 @@ HEADERS = {
     "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8,ja;q=0.7",
     "Cache-Control": "no-cache",
     "Connection": "keep-alive",
-    "Origin": "https://jinianbi.ccb.com",
+    "Origin": "https://jinianbi.ccb.cn",
     "Pragma": "no-cache",
     "Referer": f"{URL}?CCB_IBSVersion=V5&SERVLET_NAME={SERVLET_NAME}",
     "Sec-Fetch-Dest": "empty",
