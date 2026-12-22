@@ -59,7 +59,7 @@ def notify(title: str, message: str, sound: Optional[str] = None, binary: str = 
 class Alarm:
     """后台循环播放提示音，持续 seconds 秒或直到 stop()。正在响时再次 start() 不叠加。"""
 
-    def __init__(self, seconds: float = 60, sound: str = ALARM_SOUND, player: str = AFPLAY):
+    def __init__(self, seconds: float = 5, sound: str = ALARM_SOUND, player: str = AFPLAY):
         self._seconds = seconds
         self._sound = sound
         self._player = player
